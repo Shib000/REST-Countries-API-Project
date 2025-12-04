@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  --background-color: white;
+  --text-color: black;
+  --elements-color: white;
+  margin: 0;
+  font-family: Nunito, sans-serif;
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+body.dark {
+  --background-color: hsl(207, 26%, 17%);
+  --text-color: white;
+  --elements-color: hsl(209, 23%, 22%);
+}
+
+main {
+  padding: 24px;
+}
+
+a {
+  text-decoration-line: none;
+  color: inherit;
+}
+
+.heading {
+  font-weight: 800;
+}
+
+.header-container {
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 3px 8px;
+  padding: 20px;
+  width: 100%;
+  background-color: var(--elements-color);
+}
+
+.header-content {
+  max-width: 1300px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-inline: auto;
+  padding-inline: 24px;
+}
+.countries-container {
+  max-width: 1300px;
+  margin: 24px auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 40px;
+}
+
+.country-card {
+  width: 250px;
+  border-radius: 8px;
+  box-shadow: rgba(0, 0, 0, 0.2) 0px 3px 8px;
+  overflow: hidden;
+  padding-bottom: 24px;
+  display: block;
+  transition: transform 0.2s ease-in-out;
+  background-color: var(--elements-color);
+  color: var(--text-color);
+}
+
+.country-card:hover {
+  transform: scale(1.05);
+}
+.card-text {
+  padding-inline: 20px;
+}
+
+.card-text p {
+  margin-block: 8px;
+}
+
+.card-title {
+  font-size: 24px;
+  margin-block: 16px;
+}
+
+.country-card img {
+  width: 100%;
+}
+
+.search-filter-contaner {
+  max-width: 1200px;
+  margin-top: 16px;
+  margin-bottom: 48px;
+  margin-inline: auto;
+  display: flex;
+  justify-content: space-between;
+  /* align-items: center; */
+  /* Align items vertically */
+  /* margin: 20px auto;
+        padding: 0 24px; */
+}
+
+.search-container {
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+  max-width: 350px;
+  width: 100%;
+  padding: 16px;
+  color: #999;
+  border-radius: 8px;
+}
+
+.search-container input {
+  border: none;
+  outline: none;
+  margin-left: 7px;
+}
+
+.search-container input::placeholder {
+  color: #999;
+}
+
+.Filter-by-region {
+  width: 200px;
+  padding: 16px;
+  border: none;
+  outline: none;
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+  border-radius: 8px;
+}
+
+.theme-changer {
+  cursor: pointer;
+}
+@media (max-width: 768px) {
+  .countries-container {
+    justify-content: center;
+  }
+  .heading {
+    font-size: 16px;
+  }
+  .header-content p {
+    font-size: 12px;
+  }
+  .search-filter-contaner {
+    flex-direction: column;
+    gap: 32px;
+  }
+}
